@@ -30,20 +30,8 @@
         .brand-title { font-size: 38px; font-weight: 900; color: #0a2a4a; text-align: left; line-height: 1.2; white-space: nowrap; }
         .brand-title .highlight { color: #c9922b; }
         
-        /* ===== لوگوی آدمک ایساکو بالای صفحه ===== */
-        .logo-wrap {
-            width: 90px; height: 90px; flex-shrink: 0;
-            display: flex; align-items: center; justify-content: center;
-            background: transparent;
-            border: none;
-            box-shadow: none;
-            overflow: visible;
-        }
-        .logo-wrap img {
-            width: 100%; height: 100%;
-            object-fit: contain;
-            background: transparent;
-        }
+        .logo-wrap { width: 90px; height: 90px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; background: transparent; border: none; box-shadow: none; overflow: visible; }
+        .logo-wrap img { width: 100%; height: 100%; object-fit: contain; background: transparent; }
 
         .slogan-box { background: linear-gradient(135deg, #0d3b66, #1976d2); border-radius: 20px; padding: 14px 20px; margin: 10px 0 14px; text-align: center; border-left: 5px solid #ffd966; min-height: 84px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
         .slogan-main { color: #ffd966; font-size: 24px; font-weight: 700; display: flex; align-items: center; justify-content: center; gap: 4px; flex-wrap: wrap; }
@@ -66,24 +54,12 @@
         .address-box { background: linear-gradient(135deg, #e8f0fe, #d4e8ff); border-radius: 16px; padding: 8px 14px; margin: 8px 0 10px; text-align: center; border: 2px solid #1976d2; color: #0a2a4a; font-size: 14px; font-weight: 700; text-decoration: none !important; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); }
         .address-box .address-text { display: flex; align-items: center; gap: 5px; flex-wrap: nowrap; justify-content: center; }
         
-        /* ===== تنظیمات آیکون‌ها ===== */
         .app-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin-top: 10px; padding-top: 12px; border-top: 4px solid #0a4a7a; }
         .app-item { border-radius: 0; aspect-ratio: 1 / 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-decoration: none; color: #0a2a4a; font-size: 11px; font-weight: 700; padding: 4px 2px; min-height: 64px; background: transparent !important; border: none !important; box-shadow: none !important; position: relative; cursor: pointer; overflow: visible; }
         .app-item .ripple { position: absolute; border-radius: 50%; background: rgba(25, 118, 210, 0.15); transform: scale(0); animation: rippleAnim 0.7s ease-out forwards; pointer-events: none; z-index: 0; }
         @keyframes rippleAnim { 0% { transform: scale(0); opacity: 0.6; } 100% { transform: scale(4); opacity: 0; } }
         
-        .app-item .icon { 
-            width: 50px; height: 50px; 
-            border-radius: 0; 
-            object-fit: contain; 
-            display: block; 
-            margin-bottom: 3px; 
-            box-shadow: none;
-            border: none;
-            position: relative; z-index: 1; 
-            transition: all 0.3s ease; 
-            background: transparent;
-        }
+        .app-item .icon { width: 50px; height: 50px; border-radius: 0; object-fit: contain; display: block; margin-bottom: 3px; box-shadow: none; border: none; position: relative; z-index: 1; transition: all 0.3s ease; background: transparent; }
         .app-item:hover .icon { transform: scale(1.08); }
         .app-item:active .icon { transform: scale(0.92); }
         .app-item .label { font-size: 10px; font-weight: 900; color: #0a2a4a; text-transform: uppercase; position: relative; z-index: 1; }
@@ -180,7 +156,7 @@
 <body>
     <div class="card">
         <div class="header">
-            <!-- آدرس محلی برای آدمک -->
+            <!-- نام عکس آدمک شما در گیت هاب -->
             <div class="logo-wrap">
                 <img src="logo.jpg" alt="Pouria Logo" />
             </div>
@@ -210,46 +186,46 @@
             <span class="address-text">District 5 — Ayatollah Kashani St., First Shahin (Pajoohandeh)</span>
         </a>
 
+        <!-- آدرس‌های مستقیم به مخزن گیت هاب شما -->
         <div class="app-grid">
-            <!-- آدرس‌های محلی برای تمام آیکون‌ها -->
             <a href="https://eitaa.com/POURIA6043" target="_blank" class="app-item" aria-label="Eitaa">
-                <img src="eitaa.jpg" alt="Eitaa" class="icon" />
+                <img src="https://raw.githubusercontent.com/emspouria-collab/pouria-auto-parts/main/eitaa.jpg" alt="Eitaa" class="icon" />
                 <span class="label">Eitaa</span>
             </a>
             <a href="https://balad.ir/p/PWiEdeDj2afmcJ" target="_blank" class="app-item" aria-label="Balad">
-                <img src="balad.jpg" alt="Balad" class="icon" />
+                <img src="https://raw.githubusercontent.com/emspouria-collab/pouria-auto-parts/main/balad.jpg" alt="Balad" class="icon" />
                 <span class="label">Balad</span>
             </a>
             <a href="https://tapsi.ir/" target="_blank" class="app-item" aria-label="Tapsi">
-                <img src="tapsi.jpg" alt="Tapsi" class="icon" />
+                <img src="https://raw.githubusercontent.com/emspouria-collab/pouria-auto-parts/main/tapsi.jpg" alt="Tapsi" class="icon" />
                 <span class="label">Tapsi</span>
             </a>
             <a href="https://wa.me/989021213150" target="_blank" class="app-item" aria-label="WhatsApp">
-                <img src="whatsapp.jpg" alt="WhatsApp" class="icon" />
+                <img src="https://raw.githubusercontent.com/emspouria-collab/pouria-auto-parts/main/whatsapp.jpg" alt="WhatsApp" class="icon" />
                 <span class="label">WhatsApp</span>
             </a>
             <a href="https://t.me/POURIA6043" target="_blank" class="app-item" aria-label="Telegram">
-                <img src="telegram.jpg" alt="Telegram" class="icon" />
+                <img src="https://raw.githubusercontent.com/emspouria-collab/pouria-auto-parts/main/telegram.jpg" alt="Telegram" class="icon" />
                 <span class="label">Telegram</span>
             </a>
             <a href="https://rubika.ir/POURIA6043" target="_blank" class="app-item" aria-label="Rubika">
-                <img src="rubika.jpg" alt="Rubika" class="icon" />
+                <img src="https://raw.githubusercontent.com/emspouria-collab/pouria-auto-parts/main/rubika.jpg" alt="Rubika" class="icon" />
                 <span class="label">Rubika</span>
             </a>
             <a href="https://nshn.ir/QbvZXgpx-_Uu" target="_blank" class="app-item" aria-label="Neshan">
-                <img src="neshan.jpg" alt="Neshan" class="icon" />
+                <img src="https://raw.githubusercontent.com/emspouria-collab/pouria-auto-parts/main/neshan.jpg" alt="Neshan" class="icon" />
                 <span class="label">Neshan</span>
             </a>
             <a href="https://snapp.ir/" target="_blank" class="app-item" aria-label="Snapp">
-                <img src="snapp.jpg" alt="Snapp" class="icon" />
+                <img src="https://raw.githubusercontent.com/emspouria-collab/pouria-auto-parts/main/snapp.jpg" alt="Snapp" class="icon" />
                 <span class="label">Snapp</span>
             </a>
             <a href="https://alopeyk.com/" target="_blank" class="app-item" aria-label="AloPeyk">
-                <img src="alopeyk.jpg" alt="AloPeyk" class="icon" />
+                <img src="https://raw.githubusercontent.com/emspouria-collab/pouria-auto-parts/main/alopeyk.jpg" alt="AloPeyk" class="icon" />
                 <span class="label">AloPeyk</span>
             </a>
             <a href="https://www.google.com/maps/search/?api=1&query=%D8%A2%DB%8C%D8%AA+%D8%A7%D9%84%D9%84%D9%87+%DA%A9%D8%A7%D8%B4%D8%A7%D9%86%DB%8C+%D8%B4%D8%A7%D9%87%DB%8C%D9%86+%D8%AA%D9%87%D8%B1%D8%A7%D9%86" target="_blank" class="app-item googlemaps" aria-label="Google Maps">
-                <img src="map.jpg" alt="Google Maps" class="icon" />
+                <img src="https://raw.githubusercontent.com/emspouria-collab/pouria-auto-parts/main/map.jpg" alt="Google Maps" class="icon" />
                 <span class="label">MAP</span>
             </a>
         </div>

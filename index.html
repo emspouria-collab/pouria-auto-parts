@@ -107,16 +107,26 @@
   }
 
   .app-grid {
-    display: grid; grid-template-columns: repeat(5, 1fr);
-    gap: 10px; margin-top: 10px; padding-top: 12px;
-    border-top: 4px solid #0a4a7a;
-  }
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;              /* از 10px به 6px */
+  justify-items: center; /* کاشی ها وسط ستون بشینن، نه کشیده */
+  ...
+}
+
   .app-item {
     aspect-ratio: 1 / 1;
     display: flex; flex-direction: column; align-items: center; justify-content: center;
     text-decoration: none; color: #0a2a4a; padding: 4px 2px;
     transition: transform .15s ease;
-  }
+  .app-item {
+  aspect-ratio: 1 / 1;
+  width: 100%;
+  max-width: 64px;   /* سقف عرض کاشی */
+  ...
+}
+
+  
   .app-item:active { transform: scale(.92); }
   .app-item img {
     width: 50px; height: 50px; object-fit: contain;

@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-<title>Pouria Auto Parts</title>
+<title>لوازم یدکی پوریا</title>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -27,14 +27,14 @@
     gap: 10px;
   }
 
-  /* هدر: لوگو و عنوان کنار هم و وسط‌چین */
+  /* هدر وسط‌چین با لوگو و عنوان فارسی */
   .header {
     display: flex; align-items: center; justify-content: center;
     gap: 14px;
     border-bottom: 3px solid #1976d2;
     padding-bottom: 10px;
   }
-  .brand-title { font-size: 32px; font-weight: 900; color: #0a2a4a; line-height: 1.1; text-align: center; }
+  .brand-title { font-size: 30px; font-weight: 900; color: #0a2a4a; line-height: 1.2; text-align: center; }
   .brand-title .highlight { color: #c9922b; }
 
   .logo-wrap {
@@ -60,12 +60,12 @@
     text-align: center; border-left: 4px solid #ffd966;
   }
   .slogan-main {
-    color: #ffd966; font-size: 20px; font-weight: 700;
+    color: #ffd966; font-size: 19px; font-weight: 700;
     display: flex; align-items: center; justify-content: center;
     gap: 4px; flex-wrap: wrap;
   }
   .slogan-main .red { color: #ef5350; }
-  .slogan-sub { color: #d4e8ff; font-size: 11px; margin-top: 3px; }
+  .slogan-sub { color: #d4e8ff; font-size: 12px; margin-top: 3px; }
 
   .phone-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
   .phone-btn {
@@ -99,7 +99,7 @@
     display: flex; align-items: center; justify-content: space-between;
     gap: 8px; flex-wrap: wrap;
   }
-  .hours-label { font-size: 11px; font-weight: 700; color: #0a2a4a; display: flex; align-items: center; gap: 5px; }
+  .hours-label { font-size: 12px; font-weight: 700; color: #0a2a4a; display: flex; align-items: center; gap: 5px; }
   .hours-label i { color: #1976d2; font-size: 13px; }
   .hours-time {
     font-size: 11px; font-weight: 600; color: #0a2a4a;
@@ -109,7 +109,7 @@
   .quick-msg-btn {
     display: flex; align-items: center; justify-content: center; gap: 7px;
     background: #00C853; color: #fff; padding: 10px 14px; border-radius: 24px;
-    text-decoration: none; font-size: 12px; font-weight: 700;
+    text-decoration: none; font-size: 13px; font-weight: 700;
     box-shadow: 0 4px 15px rgba(0,200,83,.3);
     transition: transform .15s ease;
   }
@@ -142,20 +142,20 @@
     padding: 6px 2px;
     min-width: 0;
     overflow: hidden;
-    min-height: 80px;
+    min-height: 84px;
     transition: transform .15s ease;
   }
   .app-item:active { transform: scale(.92); }
 
-  /* آیکون‌ها محسوس‌تر بزرگ‌تر */
+  /* آیکون‌های اپ‌ها واضحاً بزرگ‌تر */
   .app-icon {
-    width: 52px;
-    height: 52px;
+    width: 54px;
+    height: 54px;
     border-radius: 14px;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 27px;
+    font-size: 28px;
     color: #fff;
     margin-bottom: 6px;
     overflow: hidden;
@@ -173,7 +173,6 @@
   .app-item .label {
     font-size: 10px;
     font-weight: 900;
-    text-transform: uppercase;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -206,39 +205,39 @@
 
   @media (max-width: 560px) {
     .card { padding: 10px 14px 1cm; gap: 9px; }
-    .brand-title { font-size: 28px; }
+    .brand-title { font-size: 26px; }
     .logo-wrap { width: 64px; height: 64px; font-size: 28px; }
     .header { gap: 12px; }
-    .slogan-main { font-size: 18px; }
+    .slogan-main { font-size: 17px; }
     .phone-btn .number { font-size: 16px; }
     .phone-btn.mobile .number { font-size: 17px; }
     .app-grid { gap: 15px 6px; padding-top: 13px; }
-    .app-icon { width: 48px; height: 48px; font-size: 25px; }
+    .app-icon { width: 50px; height: 50px; font-size: 26px; }
     .app-item .label { font-size: 9.5px; }
   }
   @media (max-width: 420px) {
     .card { padding: 8px 10px 1cm; gap: 8px; }
-    .brand-title { font-size: 23px; }
+    .brand-title { font-size: 21px; }
     .logo-wrap { width: 56px; height: 56px; font-size: 24px; }
     .header { gap: 10px; }
-    .slogan-main { font-size: 16px; }
+    .slogan-main { font-size: 15px; }
     .phone-btn .number { font-size: 14px; }
     .phone-btn.mobile .number { font-size: 15px; }
     .app-grid { gap: 14px 5px; padding-top: 12px; }
-    .app-icon { width: 46px; height: 46px; font-size: 24px; }
+    .app-icon { width: 48px; height: 48px; font-size: 25px; }
     .app-item .label { font-size: 9px; }
   }
   @media (max-width: 350px) {
     .card { padding: 6px 8px 1cm; gap: 7px; }
-    .brand-title { font-size: 19px; }
+    .brand-title { font-size: 18px; }
     .logo-wrap { width: 46px; height: 46px; font-size: 20px; }
     .header { gap: 8px; }
-    .slogan-main { font-size: 14px; }
+    .slogan-main { font-size: 13px; }
     .phone-btn .number { font-size: 12px; }
     .phone-btn.mobile .number { font-size: 13px; }
     .app-grid { gap: 12px 4px; padding-top: 11px; }
-    .app-icon { width: 42px; height: 42px; font-size: 22px; }
-    .app-item { padding: 4px 1px; min-height: 68px; }
+    .app-icon { width: 44px; height: 44px; font-size: 23px; }
+    .app-item { padding: 4px 1px; min-height: 72px; }
     .app-item .label { font-size: 8px; }
   }
 </style>
@@ -251,89 +250,89 @@
         <i class="fas fa-car"></i>
         <img src="logo.png" alt="" onerror="this.style.display='none'" />
       </div>
-      <div class="brand-title">Pouria <span class="highlight">Auto Parts</span></div>
+      <div class="brand-title">لوازم یدکی <span class="highlight">پوریا</span></div>
     </div>
 
     <div class="slogan-box">
       <div class="slogan-main">
-        <span>★</span><span>We Sell</span><span class="red">Only</span><span class="red">Original</span><span>Parts</span>
+        <span>★</span><span>فقط</span><span class="red">قطعات</span><span class="red">اورجینال</span><span>می‌فروشیم</span>
       </div>
-      <div class="slogan-sub">Specialized in Domestic &amp; Imported Auto Parts</div>
+      <div class="slogan-sub">متخصص در لوازم یدکی خودروهای داخلی و وارداتی</div>
     </div>
 
     <div class="phone-grid">
       <a href="tel:02144013150" class="phone-btn manager">
-        <span class="label"><i class="fas fa-user-tie"></i> Manager</span>
+        <span class="label"><i class="fas fa-user-tie"></i> مدیریت</span>
         <span class="number">021-44013150</span>
       </a>
       <a href="tel:02144014237" class="phone-btn expert">
-        <span class="label"><i class="fas fa-headset"></i> Sales Expert</span>
+        <span class="label"><i class="fas fa-headset"></i> کارشناس فروش</span>
         <span class="number">021-44014237</span>
       </a>
       <a href="tel:09021213150" class="phone-btn mobile">
-        <span class="label"><i class="fas fa-mobile-alt"></i> Mobile (Messengers)</span>
+        <span class="label"><i class="fas fa-mobile-alt"></i> همراه (پیام‌رسان‌ها)</span>
         <span class="number">0902-1213150</span>
       </a>
     </div>
 
     <div class="hours-section">
-      <span class="hours-label"><i class="fas fa-clock"></i> Working Hours</span>
-      <span class="hours-time">Sat–Thu 9:00 AM – 8:00 PM</span>
+      <span class="hours-label"><i class="fas fa-clock"></i> ساعات کاری</span>
+      <span class="hours-time">شنبه تا پنجشنبه ۹:۰۰ تا ۲۰:۰۰</span>
     </div>
 
     <a href="https://t.me/POURIA6043" target="_blank" class="quick-msg-btn">
-      <i class="fab fa-telegram-plane"></i><span>Quick Message (Telegram)</span>
+      <i class="fab fa-telegram-plane"></i><span>پیام سریع (تلگرام)</span>
     </a>
 
     <a href="https://www.google.com/maps/search/?api=1&query=%D8%A2%DB%8C%D8%AA+%D8%A7%D9%84%D9%84%D9%87+%DA%A9%D8%A7%D8%B4%D8%A7%D9%86%DB%8C+%D8%B4%D8%A7%D9%87%DB%8C%D9%86+%D8%AA%D9%87%D8%B1%D8%A7%D9%86" target="_blank" class="address-box">
-      District 5 — Ayatollah Kashani St., First Shahin (Pajoohandeh)
+      منطقه ۵ — خیابان آیت‌الله کاشانی، شاهین اول (پژوهنده)
     </a>
 
     <div class="app-grid">
-      <a href="https://eitaa.com/POURIA6043" target="_blank" class="app-item" aria-label="Eitaa">
+      <a href="https://eitaa.com/POURIA6043" target="_blank" class="app-item" aria-label="ایتا">
         <span class="app-icon ic-eitaa"><i class="fas fa-comments"></i><img src="eitaa.png" alt="" onerror="this.style.display='none'" /></span>
-        <span class="label">Eitaa</span>
+        <span class="label">ایتا</span>
       </a>
-      <a href="https://balad.ir/p/PWiEdeDj2afmcJ" target="_blank" class="app-item" aria-label="Balad">
+      <a href="https://balad.ir/p/PWiEdeDj2afmcJ" target="_blank" class="app-item" aria-label="بله">
         <span class="app-icon ic-balad"><i class="fas fa-map-marked-alt"></i><img src="balad.png" alt="" onerror="this.style.display='none'" /></span>
-        <span class="label">Balad</span>
+        <span class="label">بله</span>
       </a>
-      <a href="https://tapsi.ir/" target="_blank" class="app-item" aria-label="Tapsi">
+      <a href="https://tapsi.ir/" target="_blank" class="app-item" aria-label="تپسی">
         <span class="app-icon ic-tapsi"><i class="fas fa-taxi"></i><img src="tapsi.png" alt="" onerror="this.style.display='none'" /></span>
-        <span class="label">Tapsi</span>
+        <span class="label">تپسی</span>
       </a>
-      <a href="https://wa.me/989021213150" target="_blank" class="app-item" aria-label="WhatsApp">
+      <a href="https://wa.me/989021213150" target="_blank" class="app-item" aria-label="واتساپ">
         <span class="app-icon ic-whatsapp"><i class="fab fa-whatsapp"></i><img src="whatsapp.png" alt="" onerror="this.style.display='none'" /></span>
-        <span class="label">WhatsApp</span>
+        <span class="label">واتساپ</span>
       </a>
-      <a href="https://t.me/POURIA6043" target="_blank" class="app-item" aria-label="Telegram">
+      <a href="https://t.me/POURIA6043" target="_blank" class="app-item" aria-label="تلگرام">
         <span class="app-icon ic-telegram"><i class="fab fa-telegram-plane"></i><img src="telegram.png" alt="" onerror="this.style.display='none'" /></span>
-        <span class="label">Telegram</span>
+        <span class="label">تلگرام</span>
       </a>
-      <a href="https://rubika.ir/POURIA6043" target="_blank" class="app-item" aria-label="Rubika">
+      <a href="https://rubika.ir/POURIA6043" target="_blank" class="app-item" aria-label="روبیکا">
         <span class="app-icon ic-rubika"><i class="fas fa-cube"></i><img src="rubika.png" alt="" onerror="this.style.display='none'" /></span>
-        <span class="label">Rubika</span>
+        <span class="label">روبیکا</span>
       </a>
-      <a href="https://nshn.ir/QbvZXgpx-_Uu" target="_blank" class="app-item" aria-label="Neshan">
+      <a href="https://nshn.ir/QbvZXgpx-_Uu" target="_blank" class="app-item" aria-label="نشان">
         <span class="app-icon ic-neshan"><i class="fas fa-location-arrow"></i><img src="neshan.png" alt="" onerror="this.style.display='none'" /></span>
-        <span class="label">Neshan</span>
+        <span class="label">نشان</span>
       </a>
-      <a href="https://snapp.ir/" target="_blank" class="app-item" aria-label="Snapp">
+      <a href="https://snapp.ir/" target="_blank" class="app-item" aria-label="اسنپ">
         <span class="app-icon ic-snapp"><i class="fas fa-car-side"></i><img src="snapp.png" alt="" onerror="this.style.display='none'" /></span>
-        <span class="label">Snapp</span>
+        <span class="label">اسنپ</span>
       </a>
-      <a href="https://alopeyk.com/" target="_blank" class="app-item" aria-label="AloPeyk">
+      <a href="https://alopeyk.com/" target="_blank" class="app-item" aria-label="الوپیک">
         <span class="app-icon ic-alopeyk"><i class="fas fa-motorcycle"></i><img src="alopeyk.png" alt="" onerror="this.style.display='none'" /></span>
-        <span class="label">AloPeyk</span>
+        <span class="label">الوپیک</span>
       </a>
-      <a href="https://www.google.com/maps/search/?api=1&query=%D8%A2%DB%8C%D8%AA+%D8%A7%D9%84%D9%84%D9%87+%DA%A9%D8%A7%D8%B4%D8%A7%D9%86%DB%8C+%D8%B4%D8%A7%D9%87%DB%8C%D9%86+%D8%AA%D9%87%D8%B1%D8%A7%D9%86" target="_blank" class="app-item" aria-label="Google Maps">
+      <a href="https://www.google.com/maps/search/?api=1&query=%D8%A2%DB%8C%D8%AA+%D8%A7%D9%84%D9%84%D9%87+%DA%A9%D8%A7%D8%B4%D8%A7%D9%86%DB%8C+%D8%B4%D8%A7%D9%87%DB%8C%D9%86+%D8%AA%D9%87%D8%B1%D8%A7%D9%86" target="_blank" class="app-item" aria-label="گوگل مپ">
         <span class="app-icon ic-map"><i class="fas fa-map-marker-alt"></i><img src="map.png" alt="" onerror="this.style.display='none'" /></span>
-        <span class="label">MAP</span>
+        <span class="label">نقشه</span>
       </a>
     </div>
 
     <div class="footer-note">
-      <span class="badge"><span>💡 Tap any button for quick access</span><i class="fas fa-hand-pointer"></i></span>
+      <span class="badge"><span>💡 برای دسترسی سریع روی هر دکمه بزنید</span><i class="fas fa-hand-pointer"></i></span>
     </div>
 
   </div>

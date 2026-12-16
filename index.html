@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<title>لوازم یدکی پوریا</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(145deg, #06203a 0%, #0f3a5a 50%, #1a5a7a 100%);
+    font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+  }
+
+  body {
+    display: flex; justify-content: center; align-items: flex-start;
+    padding: 6px 10px 0;
+    min-height: 0;
+  }
+
+  .card {
+    max-width: 560px; width: 100%;
+    background: linear-gradient(160deg, rgba(240,245,254,.95), rgba(228,237,248,.95));
+    border-radius: 36px;
+    padding: 12px 20px 0;
+    box-shadow: 0 40px 80px -14px rgba(0,0,0,.92);
+    border: 1px solid rgba(25,118,210,.25);
+    display: flex; flex-direction: column;
+    gap: 10px;
+  }
+
+  .header {
+    display: flex; align-items: center; justify-content: center;
+    gap: 14px;
+    border-bottom: 3px solid #1976d2;
+    padding-bottom: 10px;
+  }
+  .brand-title { font-size: 30px; font-weight: 900; color: #0a2a4a; line-height: 1.2; text-align: center; }
+  .brand-title .highlight { color: #c9922b; }
+
+  .logo-wrap {
+    width: 72px; height: 72px; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(135deg, #0d3b66, #1976d2);
+    border-radius: 18px;
+    color: #ffd966; font-size: 32px;
+    box-shadow: 0 4px 12px rgba(13,59,102,.3);
+    overflow: hidden;
+    position: relative;
+  }
+  .logo-wrap img {
+    width: 100%; height: 100%; object-fit: contain;
+    position: relative; z-index: 2;
+    background: #fff;
+  }
+  .logo-wrap i { position: absolute; z-index: 1; }
+
+  .slogan-box {
+    background: linear-gradient(135deg, #0d3b66, #1976d2);
+    border-radius: 16px; padding: 10px 16px;
+    text-align: center; border-left: 4px solid #ffd966;
+  }
+  .slogan-main {
+    color: #ffd966; font-size: 19px; font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+    gap: 4px; flex-wrap: wrap;
+  }
+  .slogan-main .red { color: #ef5350; }
+  .slogan-sub { color: #d4e8ff; font-size: 12px; margin-top: 3px; }
+
+  .phone-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .phone-btn {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    background: #fff; padding: 10px 8px; border-radius: 12px;
+    border: 2px solid #b0cfe0; text-decoration: none; color: #1a2a3a;
+    min-height: 64px; text-align: center; gap: 5px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.05);
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  .phone-btn:active { transform: scale(.97); }
+  .phone-btn .label {
+    font-size: 12px; font-weight: 700; color: #0a2a4a;
+    display: flex; align-items: center; gap: 4px;
+  }
+  .phone-btn .label i { font-size: 14px; color: #1976d2; }
+  .phone-btn .number {
+    font-family: 'Arial Black', Arial, sans-serif;
+    font-size: 17px; font-weight: 900; color: #0a2a4a;
+    background: #e8f0fe; padding: 3px 10px; border-radius: 24px;
+    width: 100%; text-align: center; direction: ltr;
+  }
+  .phone-btn.manager .number { background: #ffd966; }
+  .phone-btn.mobile .number { background: #f5e5c0; font-size: 18px; }
+  .phone-btn.mobile { grid-column: 1 / -1; min-height: 56px; padding: 10px; }
+
+  .hours-section {
+    background: linear-gradient(135deg, rgba(255,255,255,.6), rgba(228,237,248,.6));
+    border-radius: 12px; padding: 8px 14px;
+    border: 1px solid rgba(25,118,210,.15);
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 8px; flex-wrap: wrap;
+  }
+  .hours-label { font-size: 12px; font-weight: 700; color: #0a2a4a; display: flex; align-items: center; gap: 5px; }
+  .hours-label i { color: #1976d2; font-size: 13px; }
+  .hours-time {
+    font-size: 11px; font-weight: 600; color: #0a2a4a;
+    background: rgba(25,118,210,.06); padding: 3px 10px; border-radius: 18px;
+  }
+
+  .quick-msg-btn {
+    display: flex; align-items: center; justify-content: center; gap: 7px;
+    background: #00C853; color: #fff; padding: 10px 14px; border-radius: 24px;
+    text-decoration: none; font-size: 13px; font-weight: 700;
+    box-shadow: 0 4px 15px rgba(0,200,83,.3);
+    transition: transform .15s ease;
+  }
+  .quick-msg-btn:active { transform: scale(.97); }
+  .quick-msg-btn i { font-size: 16px; }
+
+  .address-box {
+    background: linear-gradient(135deg, #e8f0fe, #d4e8ff);
+    border-radius: 12px; padding: 10px 12px;
+    text-align: center; border: 2px solid #1976d2; color: #0a2a4a;
+    font-size: 12px; font-weight: 700; text-decoration: none;
+    display: flex; align-items: center; justify-content: center;
+  }
+
+  /* فاصله عمودی بین ردیف‌ها کم شد */
+  .app-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 6px 8px;
+    padding-top: 10px;
+    border-top: 3px solid #0a4a7a;
+  }
+  .app-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    text-decoration: none;
+    color: #0a2a4a;
+    padding: 4px 2px;
+    min-width: 0;
+    overflow: hidden;
+    min-height: 72px;
+    transition: transform .15s ease;
+  }
+  .app-item:active { transform: scale(.92); }
+
+  .app-icon {
+    width: 54px;
+    height: 54px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    color: #fff;
+    margin-bottom: 4px;
+    overflow: hidden;
+    box-shadow: 0 5px 12px rgba(0,0,0,.18);
+    position: relative;
+    flex-shrink: 0;
+  }
+  .app-icon img {
+    width: 100%; height: 100%; object-fit: contain;
+    position: relative; z-index: 2;
+    background: #fff;
+  }
+  .app-icon i { position: absolute; z-index: 1; }
+
+  .app-item .label {
+    font-size: 10px;
+    font-weight: 900;
+    text-transform: uppercase;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .ic-eitaa   { background: linear-gradient(135deg, #ff6a00, #ff9a3c); }
+  .ic-balad   { background: linear-gradient(135deg, #2b5876, #4e4376); }
+  .ic-tapsi   { background: linear-gradient(135deg, #ff5e3a, #ff2a68); }
+  .ic-whatsapp{ background: linear-gradient(135deg, #25D366, #128C7E); }
+  .ic-telegram{ background: linear-gradient(135deg, #0088cc, #005f9e); }
+  .ic-rubika  { background: linear-gradient(135deg, #9b59b6, #e91e63); }
+  .ic-neshan  { background: linear-gradient(135deg, #00c6ff, #0072ff); }
+  .ic-snapp   { background: linear-gradient(135deg, #6dd5ed, #2193b0); }
+  .ic-alopeyk { background: linear-gradient(135deg, #f7971e, #ffd200); }
+  .ic-map     { background: linear-gradient(135deg, #34a853, #ea4335); }
+
+  .footer-note {
+    padding-top: 4px;
+    border-top: 2px dashed rgba(25,118,210,.25);
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    font-size: 11px; color: #4a6a8a;
+  }
+  .footer-note .badge {
+    background: rgba(25,118,210,.05); padding: 4px 10px; border-radius: 20px;
+    border: 1px solid rgba(25,118,210,.12);
+    display: flex; align-items: center; gap: 5px;
+  }
+
+  @media (max-width: 560px) {
+    .card { padding: 10px 14px 0; gap: 9px; }
+    .brand-title { font-size: 26px; }
+    .logo-wrap { width: 64px; height: 64px; font-size: 28px; }
+    .header { gap: 12px; }
+    .slogan-main { font-size: 17px; }
+    .phone-btn .number { font-size: 16px; }
+    .phone-btn.mobile .number { font-size: 17px; }
+    .app-grid { gap: 6px 6px; padding-top: 9px; }
+    .app-item { min-height: 68px; }
+    .app-icon { width: 50px; height: 50px; font-size: 26px; }
+    .app-item .label { font-size: 9.5px; }
+  }
+  @media (max-width: 420px) {
+    .card { padding: 8px 10px 0; gap: 8px; }
+    .brand-title { font-size: 21px; }
+    .logo-wrap { width: 56px; height: 56px; font-size: 24px; }
+    .header { gap: 10px; }
+    .slogan-main { font-size: 15px; }
+    .phone-btn .number { font-size: 14px; }
+    .phone-btn.mobile .number { font-size: 15px; }
+    .app-grid { gap: 5px 5px; padding-top: 8px; }
+    .app-item { min-height: 64px; }
+    .app-icon { width: 48px; height: 48px; font-size: 25px; }
+    .app-item .label { font-size: 9px; }
+  }
+  @media (max-width: 350px) {
+    .card { padding: 6px 8px 0; gap: 7px; }
+    .brand-title { font-size: 18px; }
+    .logo-wrap { width: 46px; height: 46px; font-size: 20px; }
+    .header { gap: 8px; }
+    .slogan-main { font-size: 13px; }
+    .phone-btn .number { font-size: 12px; }
+    .phone-btn.mobile .number { font-size: 13px; }
+    .app-grid { gap: 4px 4px; padding-top: 7px; }
+    .app-item { padding: 3px 1px; min-height: 58px; }
+    .app-icon { width: 44px; height: 44px; font-size: 23px; }
+    .app-item .label { font-size: 8px; }
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+
+    <div class="header">
+      <div class="brand-title">لوازم یدکی <span class="highlight">پوریا</span></div>
+      <div class="logo-wrap">
+        <i class="fas fa-car"></i>
+        <img src="logo.png" alt="" onerror="this.style.display='none'" />
+      </div>
+    </div>
+
+    <div class="slogan-box">
+      <div class="slogan-main">
+        <span>★</span><span>فقط</span><span class="red">قطعات</span><span class="red">اورجینال</span><span>می‌فروشیم</span>
+      </div>
+      <div class="slogan-sub">متخصص در لوازم یدکی خودروهای داخلی و وارداتی</div>
+    </div>
+
+    <div class="phone-grid">
+      <a href="tel:02144013150" class="phone-btn manager">
+        <span class="label"><i class="fas fa-user-tie"></i> مدیریت</span>
+        <span class="number">021-44013150</span>
+      </a>
+      <a href="tel:02144014237" class="phone-btn expert">
+        <span class="label"><i class="fas fa-headset"></i> کارشناس فروش</span>
+        <span class="number">021-44014237</span>
+      </a>
+      <a href="tel:09021213150" class="phone-btn mobile">
+        <span class="label"><i class="fas fa-mobile-alt"></i> همراه (پیام‌رسان‌ها)</span>
+        <span class="number">0902-1213150</span>
+      </a>
+    </div>
+
+    <div class="hours-section">
+      <span class="hours-label"><i class="fas fa-clock"></i> ساعات کاری</span>
+      <span class="hours-time">شنبه تا پنجشنبه ۹:۰۰ تا ۲۰:۰۰</span>
+    </div>
+
+    <a href="https://t.me/POURIA6043" target="_blank" class="quick-msg-btn">
+      <i class="fab fa-telegram-plane"></i><span>پیام سریع (تلگرام)</span>
+    </a>
+
+    <a href="https://www.google.com/maps/search/?api=1&query=%D8%A2%DB%8C%D8%AA+%D8%A7%D9%84%D9%84%D9%87+%DA%A9%D8%A7%D8%B4%D8%A7%D9%86%DB%8C+%D8%B4%D8%A7%D9%87%DB%8C%D9%86+%D8%AA%D9%87%D8%B1%D8%A7%D9%86" target="_blank" class="address-box">
+      منطقه ۵ — خیابان آیت‌الله کاشانی، شاهین اول (پژوهنده)
+    </a>
+
+    <div class="app-grid">
+      <a href="https://eitaa.com/POURIA6043" target="_blank" class="app-item" aria-label="Eitaa">
+        <span class="app-icon ic-eitaa"><i class="fas fa-comments"></i><img src="eitaa.png" alt="" onerror="this.style.display='none'" /></span>
+        <span class="label">Eitaa</span>
+      </a>
+      <a href="https://balad.ir/p/PWiEdeDj2afmcJ" target="_blank" class="app-item" aria-label="Balad">
+        <span class="app-icon ic-balad"><i class="fas fa-map-marked-alt"></i><img src="balad.png" alt="" onerror="this.style.display='none'" /></span>
+        <span class="label">Balad</span>
+      </a>
+      <a href="https://tapsi.ir/" target="_blank" class="app-item" aria-label="Tapsi">
+        <span class="app-icon ic-tapsi"><i class="fas fa-taxi"></i><img src="tapsi.png" alt="" onerror="this.style.display='none'" /></span>
+        <span class="label">Tapsi</span>
+      </a>
+      <a href="https://wa.me/989021213150" target="_blank" class="app-item" aria-label="WhatsApp">
+        <span class="app-icon ic-whatsapp"><i class="fab fa-whatsapp"></i><img src="whatsapp.png" alt="" onerror="this.style.display='none'" /></span>
+        <span class="label">WhatsApp</span>
+      </a>
+      <a href="https://t.me/POURIA6043" target="_blank" class="app-item" aria-label="Telegram">
+        <span class="app-icon ic-telegram"><i class="fab fa-telegram-plane"></i><img src="telegram.png" alt="" onerror="this.style.display='none'" /></span>
+        <span class="label">Telegram</span>
+      </a>
+      <a href="https://rubika.ir/POURIA6043" target="_blank" class="app-item" aria-label="Rubika">
+        <span class="app-icon ic-rubika"><i class="fas fa-cube"></i><img src="rubika.png" alt="" onerror="this.style.display='none'" /></span>
+        <span class="label">Rubika</span>
+      </a>
+      <a href="https://nshn.ir/QbvZXgpx-_Uu" target="_blank" class="app-item" aria-label="Neshan">
+        <span class="app-icon ic-neshan"><i class="fas fa-location-arrow"></i><img src="neshan.png" alt="" onerror="this.style.display='none'" /></span>
+        <span class="label">Neshan</span>
+      </a>
+      <a href="https://snapp.ir/" target="_blank" class="app-item" aria-label="Snapp">
+        <span class="app-icon ic-snapp"><i class="fas fa-car-side"></i><img src="snapp.png" alt="" onerror="this.style.display='none'" /></span>
+        <span class="label">Snapp</span>
+      </a>
+      <a href="https://alopeyk.com/" target="_blank" class="app-item" aria-label="AloPeyk">
+        <span class="app-icon ic-alopeyk"><i class="fas fa-motorcycle"></i><img src="alopeyk.png" alt="" onerror="this.style.display='none'" /></span>
+        <span class="label">AloPeyk</span>
+      </a>
+      <a href="https://www.google.com/maps/search/?api=1&query=%D8%A2%DB%8C%D8%AA+%D8%A7%D9%84%D9%84%D9%87+%DA%A9%D8%A7%D8%B4%D8%A7%D9%86%DB%8C+%D8%B4%D8%A7%D9%87%DB%8C%D9%86+%D8%AA%D9%87%D8%B1%D8%A7%D9%86" target="_blank" class="app-item" aria-label="Google Maps">
+        <span class="app-icon ic-map"><i class="fas fa-map-marker-alt"></i><img src="map.png" alt="" onerror="this.style.display='none'" /></span>
+        <span class="label">MAP</span>
+      </a>
+    </div>
+
+    <div class="footer-note">
+      <span class="badge"><span>💡 برای دسترسی سریع روی هر دکمه بزنید</span><i class="fas fa-hand-pointer"></i></span>
+    </div>
+
+  </div>
+</body>
+</html>

@@ -20,25 +20,44 @@
     max-width: 560px; width: 100%;
     background: linear-gradient(160deg, rgba(240,245,254,.95), rgba(228,237,248,.95));
     border-radius: 36px;
-    padding: 5px 20px 3px;
+    padding: 12px 20px 36px; /* افزایش ارتفاع کلی حدود ۱ سانت از پایین بدون کشیدگی */
     box-shadow: 0 40px 80px -14px rgba(0,0,0,.92);
     border: 1px solid rgba(25,118,210,.25);
     display: flex; flex-direction: column;
+    gap: 10px;
   }
 
   .header {
     display: flex; align-items: center; justify-content: space-between;
-    gap: 10px; margin-bottom: 6px;
-    border-bottom: 3px solid #1976d2; padding-bottom: 5px;
+    gap: 10px;
+    border-bottom: 3px solid #1976d2;
+    padding-bottom: 10px;
   }
   .brand-title { font-size: 32px; font-weight: 900; color: #0a2a4a; line-height: 1.1; }
   .brand-title .highlight { color: #c9922b; }
-  .logo-wrap { width: 68px; height: 68px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
-  .logo-wrap img { width: 100%; height: 100%; object-fit: contain; }
+
+  .logo-wrap {
+    width: 68px; height: 68px; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(135deg, #0d3b66, #1976d2);
+    border-radius: 16px;
+    color: #ffd966; font-size: 30px;
+    box-shadow: 0 4px 12px rgba(13,59,102,.3);
+    overflow: hidden;
+    position: relative;
+  }
+  .logo-wrap img {
+    width: 100%; height: 100%; object-fit: contain;
+    position: relative; z-index: 2;
+    background: #fff;
+  }
+  .logo-wrap i {
+    position: absolute; z-index: 1;
+  }
 
   .slogan-box {
     background: linear-gradient(135deg, #0d3b66, #1976d2);
-    border-radius: 16px; padding: 6px 16px; margin: 5px 0 6px;
+    border-radius: 16px; padding: 10px 16px;
     text-align: center; border-left: 4px solid #ffd966;
   }
   .slogan-main {
@@ -47,14 +66,14 @@
     gap: 4px; flex-wrap: wrap;
   }
   .slogan-main .red { color: #ef5350; }
-  .slogan-sub { color: #d4e8ff; font-size: 11px; margin-top: 1px; }
+  .slogan-sub { color: #d4e8ff; font-size: 11px; margin-top: 3px; }
 
-  .phone-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; margin: 5px 0 6px; }
+  .phone-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
   .phone-btn {
     display: flex; flex-direction: column; align-items: center; justify-content: center;
-    background: #fff; padding: 5px 8px; border-radius: 12px;
+    background: #fff; padding: 10px 8px; border-radius: 12px;
     border: 2px solid #b0cfe0; text-decoration: none; color: #1a2a3a;
-    min-height: 54px; text-align: center; gap: 2px;
+    min-height: 64px; text-align: center; gap: 5px;
     box-shadow: 0 4px 12px rgba(0,0,0,.05);
     transition: transform .15s ease, box-shadow .15s ease;
   }
@@ -67,16 +86,16 @@
   .phone-btn .number {
     font-family: 'Arial Black', Arial, sans-serif;
     font-size: 17px; font-weight: 900; color: #0a2a4a;
-    background: #e8f0fe; padding: 2px 10px; border-radius: 24px;
+    background: #e8f0fe; padding: 3px 10px; border-radius: 24px;
     width: 100%; text-align: center; direction: ltr;
   }
   .phone-btn.manager .number { background: #ffd966; }
   .phone-btn.mobile .number { background: #f5e5c0; font-size: 18px; }
-  .phone-btn.mobile { grid-column: 1 / -1; min-height: 44px; padding: 5px; }
+  .phone-btn.mobile { grid-column: 1 / -1; min-height: 56px; padding: 10px; }
 
   .hours-section {
     background: linear-gradient(135deg, rgba(255,255,255,.6), rgba(228,237,248,.6));
-    border-radius: 12px; padding: 4px 10px; margin: 4px 0 5px;
+    border-radius: 12px; padding: 8px 14px;
     border: 1px solid rgba(25,118,210,.15);
     display: flex; align-items: center; justify-content: space-between;
     gap: 8px; flex-wrap: wrap;
@@ -85,14 +104,14 @@
   .hours-label i { color: #1976d2; font-size: 13px; }
   .hours-time {
     font-size: 11px; font-weight: 600; color: #0a2a4a;
-    background: rgba(25,118,210,.06); padding: 2px 9px; border-radius: 18px;
+    background: rgba(25,118,210,.06); padding: 3px 10px; border-radius: 18px;
   }
 
   .quick-msg-btn {
     display: flex; align-items: center; justify-content: center; gap: 7px;
-    background: #00C853; color: #fff; padding: 5px 14px; border-radius: 24px;
+    background: #00C853; color: #fff; padding: 10px 14px; border-radius: 24px;
     text-decoration: none; font-size: 12px; font-weight: 700;
-    margin: 4px 0 5px; box-shadow: 0 4px 15px rgba(0,200,83,.3);
+    box-shadow: 0 4px 15px rgba(0,200,83,.3);
     transition: transform .15s ease;
   }
   .quick-msg-btn:active { transform: scale(.97); }
@@ -100,7 +119,7 @@
 
   .address-box {
     background: linear-gradient(135deg, #e8f0fe, #d4e8ff);
-    border-radius: 12px; padding: 5px 10px; margin: 4px 0 5px;
+    border-radius: 12px; padding: 10px 12px;
     text-align: center; border: 2px solid #1976d2; color: #0a2a4a;
     font-size: 12px; font-weight: 700; text-decoration: none;
     display: flex; align-items: center; justify-content: center;
@@ -109,72 +128,105 @@
   .app-grid {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
-    gap: 4px;
-    margin-top: 5px;
-    padding-top: 5px;
+    gap: 12px 6px;
+    padding-top: 12px;
     border-top: 3px solid #0a4a7a;
   }
   .app-item {
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: flex-start;
+    justify-content: center;
     text-decoration: none;
     color: #0a2a4a;
-    padding: 1px 0;
+    padding: 6px 2px;
+    min-height: 70px;
     transition: transform .15s ease;
   }
   .app-item:active { transform: scale(.92); }
-  .app-item img {
-    width: 36px;
-    height: 36px;
-    object-fit: contain;
-    display: block;
-    margin-bottom: 1px;
-    background: transparent;
-    border: none;
-    box-shadow: none;
+
+  .app-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    color: #fff;
+    margin-bottom: 4px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,.15);
+    position: relative;
   }
-  .app-item .label { font-size: 8px; font-weight: 900; text-transform: uppercase; }
+  .app-icon img {
+    width: 100%; height: 100%; object-fit: contain;
+    position: relative; z-index: 2;
+    background: #fff;
+  }
+  .app-icon i {
+    position: absolute; z-index: 1;
+  }
+
+  .app-item .label { font-size: 8px; font-weight: 900; text-transform: uppercase; white-space: nowrap; }
+
+  /* رنگ‌های اختصاصی آیکون‌ها به عنوان پشتیبان */
+  .ic-eitaa   { background: linear-gradient(135deg, #ff6a00, #ff9a3c); }
+  .ic-balad   { background: linear-gradient(135deg, #2b5876, #4e4376); }
+  .ic-tapsi   { background: linear-gradient(135deg, #ff5e3a, #ff2a68); }
+  .ic-whatsapp{ background: linear-gradient(135deg, #25D366, #128C7E); }
+  .ic-telegram{ background: linear-gradient(135deg, #0088cc, #005f9e); }
+  .ic-rubika  { background: linear-gradient(135deg, #9b59b6, #e91e63); }
+  .ic-neshan  { background: linear-gradient(135deg, #00c6ff, #0072ff); }
+  .ic-snapp   { background: linear-gradient(135deg, #6dd5ed, #2193b0); }
+  .ic-alopeyk { background: linear-gradient(135deg, #f7971e, #ffd200); }
+  .ic-map     { background: linear-gradient(135deg, #34a853, #ea4335); }
 
   .footer-note {
-    margin-top: 5px; padding-top: 5px;
+    padding-top: 12px;
     border-top: 2px dashed rgba(25,118,210,.25);
     display: flex; align-items: center; justify-content: center; gap: 10px;
     font-size: 11px; color: #4a6a8a;
   }
   .footer-note .badge {
-    background: rgba(25,118,210,.05); padding: 2px 9px; border-radius: 20px;
+    background: rgba(25,118,210,.05); padding: 4px 10px; border-radius: 20px;
     border: 1px solid rgba(25,118,210,.12);
     display: flex; align-items: center; gap: 5px;
   }
 
   @media (max-width: 560px) {
-    .card { padding: 5px 14px 3px; }
+    .card { padding: 10px 14px 32px; gap: 9px; }
     .brand-title { font-size: 28px; }
-    .logo-wrap { width: 62px; height: 62px; }
+    .logo-wrap { width: 62px; height: 62px; font-size: 26px; }
     .slogan-main { font-size: 18px; }
     .phone-btn .number { font-size: 16px; }
     .phone-btn.mobile .number { font-size: 17px; }
-    .app-item img { width: 34px; height: 34px; }
+    .app-icon { width: 38px; height: 38px; font-size: 20px; }
+    .app-grid { gap: 10px 5px; }
+    .app-item { min-height: 64px; }
   }
   @media (max-width: 420px) {
-    .card { padding: 4px 10px 2px; }
+    .card { padding: 8px 10px 28px; gap: 8px; }
     .brand-title { font-size: 23px; }
-    .logo-wrap { width: 54px; height: 54px; }
+    .logo-wrap { width: 54px; height: 54px; font-size: 22px; }
     .slogan-main { font-size: 16px; }
     .phone-btn .number { font-size: 14px; }
     .phone-btn.mobile .number { font-size: 15px; }
-    .app-item img { width: 30px; height: 30px; }
+    .app-grid { grid-template-columns: repeat(4, 1fr); gap: 9px 5px; }
+    .app-icon { width: 34px; height: 34px; font-size: 18px; }
+    .app-item { min-height: 58px; }
   }
   @media (max-width: 350px) {
-    .card { padding: 4px 8px 2px; }
+    .card { padding: 6px 8px 24px; gap: 7px; }
     .brand-title { font-size: 19px; }
-    .logo-wrap { width: 44px; height: 44px; }
+    .logo-wrap { width: 44px; height: 44px; font-size: 18px; }
     .slogan-main { font-size: 14px; }
     .phone-btn .number { font-size: 12px; }
     .phone-btn.mobile .number { font-size: 13px; }
-    .app-item img { width: 26px; height: 26px; }
+    .app-grid { grid-template-columns: repeat(3, 1fr); gap: 8px 4px; }
+    .app-icon { width: 30px; height: 30px; font-size: 16px; }
+    .app-item { min-height: 52px; }
+    .app-item .label { font-size: 7px; }
   }
 </style>
 </head>
@@ -182,7 +234,10 @@
   <div class="card">
 
     <div class="header">
-      <div class="logo-wrap"><img src="logo.png" alt="Pouria Logo" /></div>
+      <div class="logo-wrap">
+        <i class="fas fa-car"></i>
+        <img src="logo.png" alt="" onerror="this.style.display='none'" />
+      </div>
       <div class="brand-title">Pouria <span class="highlight">Auto Parts</span></div>
     </div>
 
@@ -223,34 +278,44 @@
 
     <div class="app-grid">
       <a href="https://eitaa.com/POURIA6043" target="_blank" class="app-item" aria-label="Eitaa">
-        <img src="eitaa.png" alt="Eitaa" /><span class="label">Eitaa</span>
+        <span class="app-icon ic-eitaa"><i class="fas fa-comments"></i><img src="eitaa.png" alt="" onerror="this.style.display='none'" /></span>
+        <span class="label">Eitaa</span>
       </a>
       <a href="https://balad.ir/p/PWiEdeDj2afmcJ" target="_blank" class="app-item" aria-label="Balad">
-        <img src="balad.png" alt="Balad" /><span class="label">Balad</span>
+        <span class="app-icon ic-balad"><i class="fas fa-map-marked-alt"></i><img src="balad.png" alt="" onerror="this.style.display='none'" /></span>
+        <span class="label">Balad</span>
       </a>
       <a href="https://tapsi.ir/" target="_blank" class="app-item" aria-label="Tapsi">
-        <img src="tapsi.png" alt="Tapsi" /><span class="label">Tapsi</span>
+        <span class="app-icon ic-tapsi"><i class="fas fa-taxi"></i><img src="tapsi.png" alt="" onerror="this.style.display='none'" /></span>
+        <span class="label">Tapsi</span>
       </a>
       <a href="https://wa.me/989021213150" target="_blank" class="app-item" aria-label="WhatsApp">
-        <img src="whatsapp.png" alt="WhatsApp" /><span class="label">WhatsApp</span>
+        <span class="app-icon ic-whatsapp"><i class="fab fa-whatsapp"></i><img src="whatsapp.png" alt="" onerror="this.style.display='none'" /></span>
+        <span class="label">WhatsApp</span>
       </a>
       <a href="https://t.me/POURIA6043" target="_blank" class="app-item" aria-label="Telegram">
-        <img src="telegram.png" alt="Telegram" /><span class="label">Telegram</span>
+        <span class="app-icon ic-telegram"><i class="fab fa-telegram-plane"></i><img src="telegram.png" alt="" onerror="this.style.display='none'" /></span>
+        <span class="label">Telegram</span>
       </a>
       <a href="https://rubika.ir/POURIA6043" target="_blank" class="app-item" aria-label="Rubika">
-        <img src="rubika.png" alt="Rubika" /><span class="label">Rubika</span>
+        <span class="app-icon ic-rubika"><i class="fas fa-cube"></i><img src="rubika.png" alt="" onerror="this.style.display='none'" /></span>
+        <span class="label">Rubika</span>
       </a>
       <a href="https://nshn.ir/QbvZXgpx-_Uu" target="_blank" class="app-item" aria-label="Neshan">
-        <img src="neshan.png" alt="Neshan" /><span class="label">Neshan</span>
+        <span class="app-icon ic-neshan"><i class="fas fa-location-arrow"></i><img src="neshan.png" alt="" onerror="this.style.display='none'" /></span>
+        <span class="label">Neshan</span>
       </a>
       <a href="https://snapp.ir/" target="_blank" class="app-item" aria-label="Snapp">
-        <img src="snapp.png" alt="Snapp" /><span class="label">Snapp</span>
+        <span class="app-icon ic-snapp"><i class="fas fa-car-side"></i><img src="snapp.png" alt="" onerror="this.style.display='none'" /></span>
+        <span class="label">Snapp</span>
       </a>
       <a href="https://alopeyk.com/" target="_blank" class="app-item" aria-label="AloPeyk">
-        <img src="alopeyk.png" alt="AloPeyk" /><span class="label">AloPeyk</span>
+        <span class="app-icon ic-alopeyk"><i class="fas fa-motorcycle"></i><img src="alopeyk.png" alt="" onerror="this.style.display='none'" /></span>
+        <span class="label">AloPeyk</span>
       </a>
       <a href="https://www.google.com/maps/search/?api=1&query=%D8%A2%DB%8C%D8%AA+%D8%A7%D9%84%D9%84%D9%87+%DA%A9%D8%A7%D8%B4%D8%A7%D9%86%DB%8C+%D8%B4%D8%A7%D9%87%DB%8C%D9%86+%D8%AA%D9%87%D8%B1%D8%A7%D9%86" target="_blank" class="app-item" aria-label="Google Maps">
-        <img src="map.png" alt="Google Maps" /><span class="label">MAP</span>
+        <span class="app-icon ic-map"><i class="fas fa-map-marker-alt"></i><img src="map.png" alt="" onerror="this.style.display='none'" /></span>
+        <span class="label">MAP</span>
       </a>
     </div>
 

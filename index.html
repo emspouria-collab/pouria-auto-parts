@@ -8,19 +8,24 @@
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
 
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(145deg, #06203a 0%, #0f3a5a 50%, #1a5a7a 100%);
+    font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+  }
+
   body {
     display: flex; justify-content: center; align-items: flex-start;
-    background: linear-gradient(145deg, #06203a 0%, #0f3a5a 50%, #1a5a7a 100%);
-    min-height: 100vh;
     padding: 6px 10px 0;
-    font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+    min-height: 0;
   }
 
   .card {
     max-width: 560px; width: 100%;
     background: linear-gradient(160deg, rgba(240,245,254,.95), rgba(228,237,248,.95));
     border-radius: 36px;
-    padding: 12px 20px 2px; /* پایین کارت کاملاً جمع شد */
+    padding: 12px 20px 0;
     box-shadow: 0 40px 80px -14px rgba(0,0,0,.92);
     border: 1px solid rgba(25,118,210,.25);
     display: flex; flex-direction: column;
@@ -170,6 +175,7 @@
   .app-item .label {
     font-size: 10px;
     font-weight: 900;
+    text-transform: uppercase;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -189,7 +195,7 @@
   .ic-map     { background: linear-gradient(135deg, #34a853, #ea4335); }
 
   .footer-note {
-    padding-top: 6px;
+    padding-top: 4px;
     border-top: 2px dashed rgba(25,118,210,.25);
     display: flex; align-items: center; justify-content: center; gap: 10px;
     font-size: 11px; color: #4a6a8a;
@@ -201,7 +207,7 @@
   }
 
   @media (max-width: 560px) {
-    .card { padding: 10px 14px 2px; gap: 9px; }
+    .card { padding: 10px 14px 0; gap: 9px; }
     .brand-title { font-size: 26px; }
     .logo-wrap { width: 64px; height: 64px; font-size: 28px; }
     .header { gap: 12px; }
@@ -213,7 +219,7 @@
     .app-item .label { font-size: 9.5px; }
   }
   @media (max-width: 420px) {
-    .card { padding: 8px 10px 2px; gap: 8px; }
+    .card { padding: 8px 10px 0; gap: 8px; }
     .brand-title { font-size: 21px; }
     .logo-wrap { width: 56px; height: 56px; font-size: 24px; }
     .header { gap: 10px; }
@@ -225,7 +231,7 @@
     .app-item .label { font-size: 9px; }
   }
   @media (max-width: 350px) {
-    .card { padding: 6px 8px 2px; gap: 7px; }
+    .card { padding: 6px 8px 0; gap: 7px; }
     .brand-title { font-size: 18px; }
     .logo-wrap { width: 46px; height: 46px; font-size: 20px; }
     .header { gap: 8px; }
@@ -243,11 +249,11 @@
   <div class="card">
 
     <div class="header">
+      <div class="brand-title">لوازم یدکی <span class="highlight">پوریا</span></div>
       <div class="logo-wrap">
         <i class="fas fa-car"></i>
         <img src="logo.png" alt="" onerror="this.style.display='none'" />
       </div>
-      <div class="brand-title">لوازم یدکی <span class="highlight">پوریا</span></div>
     </div>
 
     <div class="slogan-box">
@@ -286,45 +292,45 @@
     </a>
 
     <div class="app-grid">
-      <a href="https://eitaa.com/POURIA6043" target="_blank" class="app-item" aria-label="ایتا">
+      <a href="https://eitaa.com/POURIA6043" target="_blank" class="app-item" aria-label="Eitaa">
         <span class="app-icon ic-eitaa"><i class="fas fa-comments"></i><img src="eitaa.png" alt="" onerror="this.style.display='none'" /></span>
-        <span class="label">ایتا</span>
+        <span class="label">Eitaa</span>
       </a>
-      <a href="https://balad.ir/p/PWiEdeDj2afmcJ" target="_blank" class="app-item" aria-label="بله">
+      <a href="https://balad.ir/p/PWiEdeDj2afmcJ" target="_blank" class="app-item" aria-label="Balad">
         <span class="app-icon ic-balad"><i class="fas fa-map-marked-alt"></i><img src="balad.png" alt="" onerror="this.style.display='none'" /></span>
-        <span class="label">بله</span>
+        <span class="label">Balad</span>
       </a>
-      <a href="https://tapsi.ir/" target="_blank" class="app-item" aria-label="تپسی">
+      <a href="https://tapsi.ir/" target="_blank" class="app-item" aria-label="Tapsi">
         <span class="app-icon ic-tapsi"><i class="fas fa-taxi"></i><img src="tapsi.png" alt="" onerror="this.style.display='none'" /></span>
-        <span class="label">تپسی</span>
+        <span class="label">Tapsi</span>
       </a>
-      <a href="https://wa.me/989021213150" target="_blank" class="app-item" aria-label="واتساپ">
+      <a href="https://wa.me/989021213150" target="_blank" class="app-item" aria-label="WhatsApp">
         <span class="app-icon ic-whatsapp"><i class="fab fa-whatsapp"></i><img src="whatsapp.png" alt="" onerror="this.style.display='none'" /></span>
-        <span class="label">واتساپ</span>
+        <span class="label">WhatsApp</span>
       </a>
-      <a href="https://t.me/POURIA6043" target="_blank" class="app-item" aria-label="تلگرام">
+      <a href="https://t.me/POURIA6043" target="_blank" class="app-item" aria-label="Telegram">
         <span class="app-icon ic-telegram"><i class="fab fa-telegram-plane"></i><img src="telegram.png" alt="" onerror="this.style.display='none'" /></span>
-        <span class="label">تلگرام</span>
+        <span class="label">Telegram</span>
       </a>
-      <a href="https://rubika.ir/POURIA6043" target="_blank" class="app-item" aria-label="روبیکا">
+      <a href="https://rubika.ir/POURIA6043" target="_blank" class="app-item" aria-label="Rubika">
         <span class="app-icon ic-rubika"><i class="fas fa-cube"></i><img src="rubika.png" alt="" onerror="this.style.display='none'" /></span>
-        <span class="label">روبیکا</span>
+        <span class="label">Rubika</span>
       </a>
-      <a href="https://nshn.ir/QbvZXgpx-_Uu" target="_blank" class="app-item" aria-label="نشان">
+      <a href="https://nshn.ir/QbvZXgpx-_Uu" target="_blank" class="app-item" aria-label="Neshan">
         <span class="app-icon ic-neshan"><i class="fas fa-location-arrow"></i><img src="neshan.png" alt="" onerror="this.style.display='none'" /></span>
-        <span class="label">نشان</span>
+        <span class="label">Neshan</span>
       </a>
-      <a href="https://snapp.ir/" target="_blank" class="app-item" aria-label="اسنپ">
+      <a href="https://snapp.ir/" target="_blank" class="app-item" aria-label="Snapp">
         <span class="app-icon ic-snapp"><i class="fas fa-car-side"></i><img src="snapp.png" alt="" onerror="this.style.display='none'" /></span>
-        <span class="label">اسنپ</span>
+        <span class="label">Snapp</span>
       </a>
-      <a href="https://alopeyk.com/" target="_blank" class="app-item" aria-label="الوپیک">
+      <a href="https://alopeyk.com/" target="_blank" class="app-item" aria-label="AloPeyk">
         <span class="app-icon ic-alopeyk"><i class="fas fa-motorcycle"></i><img src="alopeyk.png" alt="" onerror="this.style.display='none'" /></span>
-        <span class="label">الوپیک</span>
+        <span class="label">AloPeyk</span>
       </a>
-      <a href="https://www.google.com/maps/search/?api=1&query=%D8%A2%DB%8C%D8%AA+%D8%A7%D9%84%D9%84%D9%87+%DA%A9%D8%A7%D8%B4%D8%A7%D9%86%DB%8C+%D8%B4%D8%A7%D9%87%DB%8C%D9%86+%D8%AA%D9%87%D8%B1%D8%A7%D9%86" target="_blank" class="app-item" aria-label="گوگل مپ">
+      <a href="https://www.google.com/maps/search/?api=1&query=%D8%A2%DB%8C%D8%AA+%D8%A7%D9%84%D9%84%D9%87+%DA%A9%D8%A7%D8%B4%D8%A7%D9%86%DB%8C+%D8%B4%D8%A7%D9%87%DB%8C%D9%86+%D8%AA%D9%87%D8%B1%D8%A7%D9%86" target="_blank" class="app-item" aria-label="Google Maps">
         <span class="app-icon ic-map"><i class="fas fa-map-marker-alt"></i><img src="map.png" alt="" onerror="this.style.display='none'" /></span>
-        <span class="label">نقشه</span>
+        <span class="label">MAP</span>
       </a>
     </div>
 

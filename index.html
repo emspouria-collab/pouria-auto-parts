@@ -20,7 +20,7 @@
     max-width: 560px; width: 100%;
     background: linear-gradient(160deg, rgba(240,245,254,.95), rgba(228,237,248,.95));
     border-radius: 44px;
-    padding: 12px 28px 8px;
+    padding: 8px 24px 6px;
     box-shadow: 0 40px 80px -14px rgba(0,0,0,.92);
     border: 1px solid rgba(25,118,210,.25);
     display: flex; flex-direction: column;
@@ -28,8 +28,8 @@
 
   .header {
     display: flex; align-items: center; justify-content: space-between;
-    gap: 14px; margin-bottom: 16px;
-    border-bottom: 4px solid #1976d2; padding-bottom: 12px;
+    gap: 14px; margin-bottom: 10px;
+    border-bottom: 4px solid #1976d2; padding-bottom: 8px;
   }
   .brand-title { font-size: 38px; font-weight: 900; color: #0a2a4a; line-height: 1.2; }
   .brand-title .highlight { color: #c9922b; }
@@ -38,7 +38,7 @@
 
   .slogan-box {
     background: linear-gradient(135deg, #0d3b66, #1976d2);
-    border-radius: 20px; padding: 14px 20px; margin: 10px 0 14px;
+    border-radius: 20px; padding: 10px 20px; margin: 8px 0 10px;
     text-align: center; border-left: 5px solid #ffd966;
   }
   .slogan-main {
@@ -49,12 +49,12 @@
   .slogan-main .red { color: #ef5350; }
   .slogan-sub { color: #d4e8ff; font-size: 13px; margin-top: 3px; }
 
-  .phone-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 10px 0 12px; }
+  .phone-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 8px 0 10px; }
   .phone-btn {
     display: flex; flex-direction: column; align-items: center; justify-content: center;
-    background: #fff; padding: 10px 8px; border-radius: 16px;
+    background: #fff; padding: 8px 8px; border-radius: 16px;
     border: 2px solid #b0cfe0; text-decoration: none; color: #1a2a3a;
-    min-height: 82px; text-align: center; gap: 3px;
+    min-height: 70px; text-align: center; gap: 3px;
     box-shadow: 0 4px 12px rgba(0,0,0,.05);
     transition: transform .15s ease, box-shadow .15s ease;
   }
@@ -72,11 +72,11 @@
   }
   .phone-btn.manager .number { background: #ffd966; }
   .phone-btn.mobile .number { background: #f5e5c0; font-size: 20px; }
-  .phone-btn.mobile { grid-column: 1 / -1; min-height: 66px; padding: 8px; }
+  .phone-btn.mobile { grid-column: 1 / -1; min-height: 56px; padding: 8px; }
 
   .hours-section {
     background: linear-gradient(135deg, rgba(255,255,255,.6), rgba(228,237,248,.6));
-    border-radius: 16px; padding: 8px 14px; margin: 8px 0 10px;
+    border-radius: 16px; padding: 6px 14px; margin: 6px 0 8px;
     border: 1px solid rgba(25,118,210,.15);
     display: flex; align-items: center; justify-content: space-between;
     gap: 8px; flex-wrap: wrap;
@@ -90,9 +90,9 @@
 
   .quick-msg-btn {
     display: flex; align-items: center; justify-content: center; gap: 8px;
-    background: #00C853; color: #fff; padding: 8px 16px; border-radius: 28px;
+    background: #00C853; color: #fff; padding: 7px 16px; border-radius: 28px;
     text-decoration: none; font-size: 14px; font-weight: 700;
-    margin: 8px 0 10px; box-shadow: 0 4px 15px rgba(0,200,83,.3);
+    margin: 6px 0 8px; box-shadow: 0 4px 15px rgba(0,200,83,.3);
     transition: transform .15s ease;
   }
   .quick-msg-btn:active { transform: scale(.97); }
@@ -100,7 +100,7 @@
 
   .address-box {
     background: linear-gradient(135deg, #e8f0fe, #d4e8ff);
-    border-radius: 16px; padding: 8px 14px; margin: 8px 0 10px;
+    border-radius: 16px; padding: 7px 14px; margin: 6px 0 8px;
     text-align: center; border: 2px solid #1976d2; color: #0a2a4a;
     font-size: 14px; font-weight: 700; text-decoration: none;
     display: flex; align-items: center; justify-content: center;
@@ -109,9 +109,9 @@
   .app-grid {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
-    gap: 8px;
-    margin-top: 10px;
-    padding-top: 12px;
+    gap: 6px;
+    margin-top: 8px;
+    padding-top: 8px;
     border-top: 4px solid #0a4a7a;
   }
   .app-item {
@@ -121,7 +121,7 @@
     justify-content: flex-start;
     text-decoration: none;
     color: #0a2a4a;
-    padding: 4px 0;
+    padding: 2px 0;
     transition: transform .15s ease;
   }
   .app-item:active { transform: scale(.92); }
@@ -138,7 +138,7 @@
   .app-item .label { font-size: 10px; font-weight: 900; text-transform: uppercase; }
 
   .footer-note {
-    margin-top: 12px; padding-top: 10px;
+    margin-top: 8px; padding-top: 8px;
     border-top: 2px dashed rgba(25,118,210,.25);
     display: flex; align-items: center; justify-content: center; gap: 10px;
     font-size: 13px; color: #4a6a8a;
@@ -150,7 +150,7 @@
   }
 
   @media (max-width: 560px) {
-    .card { padding: 10px 18px 6px; }
+    .card { padding: 8px 18px 6px; }
     .brand-title { font-size: 34px; }
     .logo-wrap { width: 82px; height: 82px; }
     .slogan-main { font-size: 22px; }
@@ -159,7 +159,7 @@
     .app-item img { width: 44px; height: 44px; }
   }
   @media (max-width: 420px) {
-    .card { padding: 8px 14px 4px; }
+    .card { padding: 6px 14px 4px; }
     .brand-title { font-size: 28px; }
     .logo-wrap { width: 70px; height: 70px; }
     .slogan-main { font-size: 19px; }

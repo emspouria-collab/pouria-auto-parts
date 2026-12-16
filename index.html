@@ -1,141 +1,251 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-    <title>Pouria Auto Parts</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { display: flex; justify-content: center; align-items: center; min-height: 100vh; background: linear-gradient(145deg, #06203a 0%, #0f3a5a 50%, #1a5a7a 100%); padding: 20px; font-family: 'Segoe UI', Tahoma, Arial, sans-serif; }
-        .card { max-width: 560px; width: 100%; background: linear-gradient(160deg, rgba(240, 245, 254, 0.95), rgba(228, 237, 248, 0.95)); border-radius: 44px; padding: 12px 28px 8px; min-height: 776px; box-shadow: 0 40px 80px -14px rgba(0, 0, 0, 0.92); border: 1px solid rgba(25, 118, 210, 0.25); position: relative; display: flex; flex-direction: column; margin-top: -1cm; }
-        .header { display: flex; flex-direction: row; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 16px; border-bottom: 4px solid #1976d2; padding-bottom: 12px; }
-        .brand-title { font-size: 38px; font-weight: 900; color: #0a2a4a; white-space: nowrap; }
-        .brand-title .highlight { color: #c9922b; }
-        .logo-wrap { width: 90px; height: 90px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
-        .logo-wrap img { width: 100%; height: 100%; object-fit: contain; }
-        .slogan-box { background: linear-gradient(135deg, #0d3b66, #1976d2); border-radius: 20px; padding: 14px 20px; margin: 10px 0 14px; text-align: center; border-left: 5px solid #ffd966; display: flex; flex-direction: column; align-items: center; justify-content: center; }
-        .slogan-main { color: #ffd966; font-size: 24px; font-weight: 700; display: flex; align-items: center; justify-content: center; gap: 4px; flex-wrap: wrap; }
-        .slogan-main .red { color: #ef5350; }
-        .slogan-sub { color: #d4e8ff; font-size: 13px; margin-top: 3px; }
-        .phone-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 10px 0 12px; }
-        .phone-btn { display: flex; flex-direction: column; align-items: center; justify-content: center; background: #ffffff; padding: 10px 8px; border-radius: 16px; border: 2px solid #b0cfe0; text-decoration: none; color: #1a2a3a; min-height: 82px; text-align: center; gap: 3px; }
-        .phone-btn .label { font-size: 14px; font-weight: 700; color: #0a2a4a; display: flex; align-items: center; gap: 5px; }
-        .phone-btn .label i { font-size: 16px; color: #1976d2; }
-        .phone-btn .number { font-family: 'Arial Black', Arial, sans-serif; font-size: 19px; font-weight: 900; color: #0a2a4a; background: #e8f0fe; padding: 4px 12px; border-radius: 28px; width: 100%; text-align: center; direction: ltr; }
-        .phone-btn.manager .number { background: #ffd966; }
-        .phone-btn.mobile .number { background: #f5e5c0; font-size: 20px; }
-        .phone-btn.mobile { grid-column: 1 / -1; min-height: 66px; }
-        .hours-section { background: linear-gradient(135deg, rgba(255, 255, 255, 0.6), rgba(228, 237, 248, 0.6)); border-radius: 16px; padding: 8px 14px; margin: 8px 0 10px; display: flex; align-items: center; justify-content: space-between; border: 1px solid rgba(25, 118, 210, 0.15); }
-        .hours-section .hours-label { font-size: 13px; font-weight: 700; color: #0a2a4a; display: flex; align-items: center; gap: 6px; }
-        .hours-section .hours-label i { color: #1976d2; }
-        .hours-section .hours-time { font-size: 13px; font-weight: 600; color: #0a2a4a; background: rgba(25, 118, 210, 0.06); padding: 3px 12px; border-radius: 20px; }
-        .quick-msg-btn { display: flex; align-items: center; justify-content: center; gap: 8px; background: #00C853; color: #fff; padding: 8px 16px; border-radius: 28px; text-decoration: none; font-size: 14px; font-weight: 700; margin: 8px 0 10px; }
-        .address-box { background: linear-gradient(135deg, #e8f0fe, #d4e8ff); border-radius: 16px; padding: 8px 14px; margin: 8px 0 10px; text-align: center; border: 2px solid #1976d2; color: #0a2a4a; font-size: 14px; font-weight: 700; text-decoration: none !important; display: flex; align-items: center; justify-content: center; }
-        .app-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin-top: 10px; padding-top: 12px; border-top: 4px solid #0a4a7a; }
-        .app-item { aspect-ratio: 1 / 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-decoration: none; color: #0a2a4a; font-size: 11px; font-weight: 700; padding: 4px 2px; background: transparent !important; border: none !important; position: relative; }
-        .app-item .icon { width: 50px; height: 50px; object-fit: contain; display: block; margin-bottom: 3px; }
-        .app-item .label { font-size: 10px; font-weight: 900; text-transform: uppercase; }
-        .footer-note { margin-top: 12px; padding-top: 10px; border-top: 2px dashed rgba(25, 118, 210, 0.25); display: flex; align-items: center; justify-content: center; font-size: 13px; color: #4a6a8a; }
-        .footer-note .badge { background: rgba(25, 118, 210, 0.05); padding: 4px 12px; border-radius: 24px; display: flex; align-items: center; gap: 6px; }
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<title>Pouria Auto Parts</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
 
-        @media (max-width: 560px) {
-            .card { padding: 10px 18px 6px; min-height: 700px; }
-            .brand-title { font-size: 34px; }
-            .logo-wrap { width: 82px; height: 82px; }
-            .app-item .icon { width: 44px; height: 44px; }
-        }
-        @media (max-width: 420px) {
-            .brand-title { font-size: 28px; }
-            .logo-wrap { width: 70px; height: 70px; }
-            .app-item .icon { width: 38px; height: 38px; }
-        }
-        @media (max-width: 350px) {
-            .brand-title { font-size: 22px; }
-            .logo-wrap { width: 56px; height: 56px; }
-            .app-item .icon { width: 32px; height: 32px; }
-        }
-    </style>
+  body {
+    display: flex; justify-content: center; align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(145deg, #06203a 0%, #0f3a5a 50%, #1a5a7a 100%);
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+  }
+
+  .card {
+    max-width: 560px; width: 100%;
+    background: linear-gradient(160deg, rgba(240,245,254,.95), rgba(228,237,248,.95));
+    border-radius: 44px;
+    padding: 12px 28px 8px;
+    box-shadow: 0 40px 80px -14px rgba(0,0,0,.92);
+    border: 1px solid rgba(25,118,210,.25);
+    display: flex; flex-direction: column;
+  }
+
+  .header {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 14px; margin-bottom: 16px;
+    border-bottom: 4px solid #1976d2; padding-bottom: 12px;
+  }
+  .brand-title { font-size: 38px; font-weight: 900; color: #0a2a4a; line-height: 1.2; }
+  .brand-title .highlight { color: #c9922b; }
+  .logo-wrap { width: 90px; height: 90px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
+  .logo-wrap img { width: 100%; height: 100%; object-fit: contain; }
+
+  .slogan-box {
+    background: linear-gradient(135deg, #0d3b66, #1976d2);
+    border-radius: 20px; padding: 14px 20px; margin: 10px 0 14px;
+    text-align: center; border-left: 5px solid #ffd966;
+  }
+  .slogan-main {
+    color: #ffd966; font-size: 24px; font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+    gap: 4px; flex-wrap: wrap;
+  }
+  .slogan-main .red { color: #ef5350; }
+  .slogan-sub { color: #d4e8ff; font-size: 13px; margin-top: 3px; }
+
+  .phone-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 10px 0 12px; }
+  .phone-btn {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    background: #fff; padding: 10px 8px; border-radius: 16px;
+    border: 2px solid #b0cfe0; text-decoration: none; color: #1a2a3a;
+    min-height: 82px; text-align: center; gap: 3px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.05);
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  .phone-btn:active { transform: scale(.97); }
+  .phone-btn .label {
+    font-size: 14px; font-weight: 700; color: #0a2a4a;
+    display: flex; align-items: center; gap: 5px;
+  }
+  .phone-btn .label i { font-size: 16px; color: #1976d2; }
+  .phone-btn .number {
+    font-family: 'Arial Black', Arial, sans-serif;
+    font-size: 19px; font-weight: 900; color: #0a2a4a;
+    background: #e8f0fe; padding: 4px 12px; border-radius: 28px;
+    width: 100%; text-align: center; direction: ltr;
+  }
+  .phone-btn.manager .number { background: #ffd966; }
+  .phone-btn.mobile .number { background: #f5e5c0; font-size: 20px; }
+  .phone-btn.mobile { grid-column: 1 / -1; min-height: 66px; padding: 8px; }
+
+  .hours-section {
+    background: linear-gradient(135deg, rgba(255,255,255,.6), rgba(228,237,248,.6));
+    border-radius: 16px; padding: 8px 14px; margin: 8px 0 10px;
+    border: 1px solid rgba(25,118,210,.15);
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 8px; flex-wrap: wrap;
+  }
+  .hours-label { font-size: 13px; font-weight: 700; color: #0a2a4a; display: flex; align-items: center; gap: 6px; }
+  .hours-label i { color: #1976d2; font-size: 15px; }
+  .hours-time {
+    font-size: 13px; font-weight: 600; color: #0a2a4a;
+    background: rgba(25,118,210,.06); padding: 3px 12px; border-radius: 20px;
+  }
+
+  .quick-msg-btn {
+    display: flex; align-items: center; justify-content: center; gap: 8px;
+    background: #00C853; color: #fff; padding: 8px 16px; border-radius: 28px;
+    text-decoration: none; font-size: 14px; font-weight: 700;
+    margin: 8px 0 10px; box-shadow: 0 4px 15px rgba(0,200,83,.3);
+    transition: transform .15s ease;
+  }
+  .quick-msg-btn:active { transform: scale(.97); }
+  .quick-msg-btn i { font-size: 18px; }
+
+  .address-box {
+    background: linear-gradient(135deg, #e8f0fe, #d4e8ff);
+    border-radius: 16px; padding: 8px 14px; margin: 8px 0 10px;
+    text-align: center; border: 2px solid #1976d2; color: #0a2a4a;
+    font-size: 14px; font-weight: 700; text-decoration: none;
+    display: flex; align-items: center; justify-content: center;
+  }
+
+  .app-grid {
+    display: grid; grid-template-columns: repeat(5, 1fr);
+    gap: 10px; margin-top: 10px; padding-top: 12px;
+    border-top: 4px solid #0a4a7a;
+  }
+  .app-item {
+    aspect-ratio: 1 / 1;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-decoration: none; color: #0a2a4a; padding: 4px 2px;
+    transition: transform .15s ease;
+  }
+  .app-item:active { transform: scale(.92); }
+  .app-item img {
+    width: 50px; height: 50px; object-fit: contain;
+    display: block; margin-bottom: 3px;
+    background: transparent; border: none; box-shadow: none;
+  }
+  .app-item .label { font-size: 10px; font-weight: 900; text-transform: uppercase; }
+
+  .footer-note {
+    margin-top: 12px; padding-top: 10px;
+    border-top: 2px dashed rgba(25,118,210,.25);
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    font-size: 13px; color: #4a6a8a;
+  }
+  .footer-note .badge {
+    background: rgba(25,118,210,.05); padding: 4px 12px; border-radius: 24px;
+    border: 1px solid rgba(25,118,210,.12);
+    display: flex; align-items: center; gap: 6px;
+  }
+
+  @media (max-width: 560px) {
+    .card { padding: 10px 18px 6px; }
+    .brand-title { font-size: 34px; }
+    .logo-wrap { width: 82px; height: 82px; }
+    .slogan-main { font-size: 22px; }
+    .phone-btn .number { font-size: 18px; }
+    .phone-btn.mobile .number { font-size: 19px; }
+    .app-item img { width: 44px; height: 44px; }
+  }
+  @media (max-width: 420px) {
+    .card { padding: 8px 14px 4px; }
+    .brand-title { font-size: 28px; }
+    .logo-wrap { width: 70px; height: 70px; }
+    .slogan-main { font-size: 19px; }
+    .phone-btn .number { font-size: 16px; }
+    .phone-btn.mobile .number { font-size: 17px; }
+    .app-item img { width: 38px; height: 38px; }
+  }
+  @media (max-width: 350px) {
+    .card { padding: 6px 10px 4px; }
+    .brand-title { font-size: 22px; }
+    .logo-wrap { width: 56px; height: 56px; }
+    .slogan-main { font-size: 16px; }
+    .phone-btn .number { font-size: 14px; }
+    .phone-btn.mobile .number { font-size: 15px; }
+    .app-item img { width: 32px; height: 32px; }
+  }
+</style>
 </head>
 <body>
-    <div class="card">
-        <div class="header">
-            <div class="logo-wrap">
-                <img src="logo.jpg" alt="Pouria Logo" />
-            </div>
-            <div class="brand-title">
-                Pouria <span class="highlight">Auto Parts</span>
-            </div>
-        </div>
-        <div class="slogan-box">
-            <div class="slogan-main">
-                <span>★</span><span>We Sell</span><span class="red">Only</span><span class="red">Original</span><span>Parts</span>
-            </div>
-            <div class="slogan-sub">Specialized in Domestic &amp; Imported Auto Parts</div>
-        </div>
-        <div class="phone-grid">
-            <a href="tel:02144013150" class="phone-btn manager"><span class="label"><i class="fas fa-user-tie"></i> Manager</span><span class="number">021-44013150</span></a>
-            <a href="tel:02144014237" class="phone-btn expert"><span class="label"><i class="fas fa-headset"></i> Sales Expert</span><span class="number">021-44014237</span></a>
-            <a href="tel:09021213150" class="phone-btn mobile"><span class="label"><i class="fas fa-mobile-alt"></i> Mobile (Messengers)</span><span class="number">0902-1213150</span></a>
-        </div>
-        <div class="hours-section">
-            <span class="hours-label"><i class="fas fa-clock"></i> Working Hours</span>
-            <span class="hours-time">Sat–Thu 9:00 AM – 8:00 PM</span>
-        </div>
-        <a href="https://t.me/POURIA6043" target="_blank" class="quick-msg-btn">
-            <i class="fab fa-telegram-plane"></i><span>Quick Message (Telegram)</span>
-        </a>
-        <a href="https://www.google.com/maps/search/?api=1&query=%D8%A2%DB%8C%D8%AA+%D8%A7%D9%84%D9%84%D9%87+%DA%A9%D8%A7%D8%B4%D8%A7%D9%86%DB%8C+%D8%B4%D8%A7%D9%87%DB%8C%D9%86+%D8%AA%D9%87%D8%B1%D8%A7%D9%86" target="_blank" class="address-box">
-            <span class="address-text">District 5 — Ayatollah Kashani St., First Shahin (Pajoohandeh)</span>
-        </a>
+  <div class="card">
 
-        <div class="app-grid">
-            <a href="https://eitaa.com/POURIA6043" target="_blank" class="app-item" aria-label="Eitaa">
-                <img src="https://raw.githubusercontent.com/emspouria-collab/pouria-auto-parts/main/eitaa.jpg?v=3" alt="Eitaa" class="icon" />
-                <span class="label">Eitaa</span>
-            </a>
-            <a href="https://balad.ir/p/PWiEdeDj2afmcJ" target="_blank" class="app-item" aria-label="Balad">
-                <img src="https://raw.githubusercontent.com/emspouria-collab/pouria-auto-parts/main/balad.jpg?v=3" alt="Balad" class="icon" />
-                <span class="label">Balad</span>
-            </a>
-            <a href="https://tapsi.ir/" target="_blank" class="app-item" aria-label="Tapsi">
-                <img src="https://raw.githubusercontent.com/emspouria-collab/pouria-auto-parts/main/tapsi.jpg?v=3" alt="Tapsi" class="icon" />
-                <span class="label">Tapsi</span>
-            </a>
-            <a href="https://wa.me/989021213150" target="_blank" class="app-item" aria-label="WhatsApp">
-                <img src="https://raw.githubusercontent.com/emspouria-collab/pouria-auto-parts/main/whatsapp.jpg?v=3" alt="WhatsApp" class="icon" />
-                <span class="label">WhatsApp</span>
-            </a>
-            <a href="https://t.me/POURIA6043" target="_blank" class="app-item" aria-label="Telegram">
-                <img src="https://raw.githubusercontent.com/emspouria-collab/pouria-auto-parts/main/telegram.jpg?v=3" alt="Telegram" class="icon" />
-                <span class="label">Telegram</span>
-            </a>
-            <a href="https://rubika.ir/POURIA6043" target="_blank" class="app-item" aria-label="Rubika">
-                <img src="https://raw.githubusercontent.com/emspouria-collab/pouria-auto-parts/main/rubika.jpg?v=3" alt="Rubika" class="icon" />
-                <span class="label">Rubika</span>
-            </a>
-            <a href="https://nshn.ir/QbvZXgpx-_Uu" target="_blank" class="app-item" aria-label="Neshan">
-                <img src="https://raw.githubusercontent.com/emspouria-collab/pouria-auto-parts/main/neshan.jpg?v=3" alt="Neshan" class="icon" />
-                <span class="label">Neshan</span>
-            </a>
-            <a href="https://snapp.ir/" target="_blank" class="app-item" aria-label="Snapp">
-                <img src="https://raw.githubusercontent.com/emspouria-collab/pouria-auto-parts/main/snapp.jpg?v=3" alt="Snapp" class="icon" />
-                <span class="label">Snapp</span>
-            </a>
-            <a href="https://alopeyk.com/" target="_blank" class="app-item" aria-label="AloPeyk">
-                <img src="https://raw.githubusercontent.com/emspouria-collab/pouria-auto-parts/main/alopeyk.jpg?v=3" alt="AloPeyk" class="icon" />
-                <span class="label">AloPeyk</span>
-            </a>
-            <a href="https://www.google.com/maps/search/?api=1&query=%D8%A2%DB%8C%D8%AA+%D8%A7%D9%84%D9%84%D9%87+%DA%A9%D8%A7%D8%B4%D8%A7%D9%86%DB%8C+%D8%B4%D8%A7%D9%87%DB%8C%D9%86+%D8%AA%D9%87%D8%B1%D8%A7%D9%86" target="_blank" class="app-item googlemaps" aria-label="Google Maps">
-                <img src="https://raw.githubusercontent.com/emspouria-collab/pouria-auto-parts/main/map.jpg?v=3" alt="Google Maps" class="icon" />
-                <span class="label">MAP</span>
-            </a>
-        </div>
-
-        <div class="footer-note">
-            <span class="badge"><span>💡 Tap any button for quick access</span><i class="fas fa-hand-pointer"></i></span>
-        </div>
+    <div class="header">
+      <div class="logo-wrap"><img src="logo.png" alt="Pouria Logo" /></div>
+      <div class="brand-title">Pouria <span class="highlight">Auto Parts</span></div>
     </div>
+
+    <div class="slogan-box">
+      <div class="slogan-main">
+        <span>★</span><span>We Sell</span><span class="red">Only</span><span class="red">Original</span><span>Parts</span>
+      </div>
+      <div class="slogan-sub">Specialized in Domestic &amp; Imported Auto Parts</div>
+    </div>
+
+    <div class="phone-grid">
+      <a href="tel:02144013150" class="phone-btn manager">
+        <span class="label"><i class="fas fa-user-tie"></i> Manager</span>
+        <span class="number">021-44013150</span>
+      </a>
+      <a href="tel:02144014237" class="phone-btn expert">
+        <span class="label"><i class="fas fa-headset"></i> Sales Expert</span>
+        <span class="number">021-44014237</span>
+      </a>
+      <a href="tel:09021213150" class="phone-btn mobile">
+        <span class="label"><i class="fas fa-mobile-alt"></i> Mobile (Messengers)</span>
+        <span class="number">0902-1213150</span>
+      </a>
+    </div>
+
+    <div class="hours-section">
+      <span class="hours-label"><i class="fas fa-clock"></i> Working Hours</span>
+      <span class="hours-time">Sat–Thu 9:00 AM – 8:00 PM</span>
+    </div>
+
+    <a href="https://t.me/POURIA6043" target="_blank" class="quick-msg-btn">
+      <i class="fab fa-telegram-plane"></i><span>Quick Message (Telegram)</span>
+    </a>
+
+    <a href="https://www.google.com/maps/search/?api=1&query=%D8%A2%DB%8C%D8%AA+%D8%A7%D9%84%D9%84%D9%87+%DA%A9%D8%A7%D8%B4%D8%A7%D9%86%DB%8C+%D8%B4%D8%A7%D9%87%DB%8C%D9%86+%D8%AA%D9%87%D8%B1%D8%A7%D9%86" target="_blank" class="address-box">
+      District 5 — Ayatollah Kashani St., First Shahin (Pajoohandeh)
+    </a>
+
+    <div class="app-grid">
+      <a href="https://eitaa.com/POURIA6043" target="_blank" class="app-item" aria-label="Eitaa">
+        <img src="eitaa.png" alt="Eitaa" /><span class="label">Eitaa</span>
+      </a>
+      <a href="https://balad.ir/p/PWiEdeDj2afmcJ" target="_blank" class="app-item" aria-label="Balad">
+        <img src="balad.png" alt="Balad" /><span class="label">Balad</span>
+      </a>
+      <a href="https://tapsi.ir/" target="_blank" class="app-item" aria-label="Tapsi">
+        <img src="tapsi.png" alt="Tapsi" /><span class="label">Tapsi</span>
+      </a>
+      <a href="https://wa.me/989021213150" target="_blank" class="app-item" aria-label="WhatsApp">
+        <img src="whatsapp.png" alt="WhatsApp" /><span class="label">WhatsApp</span>
+      </a>
+      <a href="https://t.me/POURIA6043" target="_blank" class="app-item" aria-label="Telegram">
+        <img src="telegram.png" alt="Telegram" /><span class="label">Telegram</span>
+      </a>
+      <a href="https://rubika.ir/POURIA6043" target="_blank" class="app-item" aria-label="Rubika">
+        <img src="rubika.png" alt="Rubika" /><span class="label">Rubika</span>
+      </a>
+      <a href="https://nshn.ir/QbvZXgpx-_Uu" target="_blank" class="app-item" aria-label="Neshan">
+        <img src="neshan.png" alt="Neshan" /><span class="label">Neshan</span>
+      </a>
+      <a href="https://snapp.ir/" target="_blank" class="app-item" aria-label="Snapp">
+        <img src="snapp.png" alt="Snapp" /><span class="label">Snapp</span>
+      </a>
+      <a href="https://alopeyk.com/" target="_blank" class="app-item" aria-label="AloPeyk">
+        <img src="alopeyk.png" alt="AloPeyk" /><span class="label">AloPeyk</span>
+      </a>
+      <a href="https://www.google.com/maps/search/?api=1&query=%D8%A2%DB%8C%D8%AA+%D8%A7%D9%84%D9%84%D9%87+%DA%A9%D8%A7%D8%B4%D8%A7%D9%86%DB%8C+%D8%B4%D8%A7%D9%87%DB%8C%D9%86+%D8%AA%D9%87%D8%B1%D8%A7%D9%86" target="_blank" class="app-item" aria-label="Google Maps">
+        <img src="map.png" alt="Google Maps" /><span class="label">MAP</span>
+      </a>
+    </div>
+
+    <div class="footer-note">
+      <span class="badge"><span>💡 Tap any button for quick access</span><i class="fas fa-hand-pointer"></i></span>
+    </div>
+
+  </div>
 </body>
 </html>
